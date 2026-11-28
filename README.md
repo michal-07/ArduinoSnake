@@ -51,7 +51,7 @@ Projekt składa się z trzech warstw: warstwy sprzętowej (IoT), warstwy chmurow
                                       v
                         +---------------------------+
                         | Firebase Realtime Database |
-                        |     (/rankingv1.json)      |
+                        |     (/ranking.json)      |
                         +---------------------------+
                                       ^
                                       | Fetch API (GET co 3s)
